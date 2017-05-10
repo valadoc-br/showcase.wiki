@@ -8,7 +8,7 @@ O site foi desenvolvido com Jekyll, logo então será necessário tê-lo instala
 
 * Faça um clone do fork
 
-    `git clocne https://github.com/valadoc-br/valadoc-br.github.io.git`
+    `git clone https://github.com/valadoc-br/valadoc-br.github.io.git`
 
 * Crie uma issue
     
