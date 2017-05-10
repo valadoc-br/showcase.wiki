@@ -1,15 +1,37 @@
+# Observação
+
+O site foi desenvolvido com Jekyll, logo então será necessário tê-lo instalado para poder contribuir e rodar a aplicação localmente.
+
 ## Como contribuir
 
-* Crie uma issue referente ao que você gostaria de colaborar e aguarde a aprovação ou pegue uma issue disponível
+* Dê um fork no repositório principal
 
-* Caso a issue que você criou seja aprovada ou a issue esteja disponível dê um fork no repositório principal
+* Faça um clone do fork
 
-    `https://github.com/valadoc-br/valadoc-br.github.io.git`
+    `git clocne https://github.com/valadoc-br/valadoc-br.github.io.git`
 
-* crie uma branch para efetuar sua mudança
+* Crie uma issue
+    
+    > Para facilitar a rastreabilidade, crie uma issue com o nome do componente a ser criado ou modificado. Por exemplo, se o componente é um **combobox** então deve-se manter o nome dele sempre a frente na issue criada:
 
-    > Para facilitar a rastreabilidade, é recomendado que você crie uma branch identificada com o número da issue aberta ou disponível. Por exemplo, se a issue é a #1984, então a branch deve ser nomeada como issue1984. Seguindo esse padrão, a criação da nova branch para atender a issue #1984 seria assim:
+    `ComboBox - inclusão de uma nova implementação`
 
-    `git checkout -b issue1984`
+    > A criação da issue serve para permitir que outros saibam qual componente você já está trabalhando, evitando assim varias pessoas desenvolvendo no mesmo componente. 
 
-* após finalização nos envie um pull request no repositório principal para avaliação
+* Crie uma Branch:
+
+    > despois de ter criado sua issue crie um branch com: 
+    
+    `nome do componente(em minusculo) + "-" + o numero da issue`
+
+    > Então seguindo esse padrão o nome do será branch deve fica assim **combobox-1**. Exemplo:
+
+    `git checkout -b combobox-1`
+
+* Caso seja um novo componente basta criar um o arquivo com o nome(em minusculo) do componente na pasta `componentes`. Logo depois adicione o nome do componente e link no arquivo `menu-lateral.html` que está na pasta `_includes`.
+
+    > O codigo `{{ site.url }}` é responsável pela url base. Exemplo a inclusão do componente no menu deve ficar assim:
+
+    `<li><a href="{{ site.url }}/componentes/combobox">ComboBox</a></li>`
+
+* Após finalização nos envie um pull request no repositório principal para avaliação
